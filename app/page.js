@@ -1,4 +1,3 @@
-// jcortez3
 "use client";
 
 import { useAuth } from "@/components/AuthProvider";

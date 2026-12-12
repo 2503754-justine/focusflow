@@ -1,4 +1,3 @@
-// jcortez3
 import "./globals.css";
 import AuthProvider from "@/components/AuthProvider";
 import ToastProvider from "@/components/ToastProvider";

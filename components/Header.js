@@ -1,4 +1,3 @@
-// jcortez3
 "use client";
 
 import { signOut } from "firebase/auth";

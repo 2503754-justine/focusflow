@@ -1,4 +1,3 @@
-// jcortez3
 "use client";
 
 import { useState } from "react";

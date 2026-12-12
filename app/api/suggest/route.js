@@ -1,4 +1,3 @@
-// jcortez3
 import { NextResponse } from "next/server";
 import { fallbackSuggestions, sanitizeSuggestions } from "@/lib/planner";
 
