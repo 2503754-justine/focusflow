@@ -1,0 +1,10 @@
+# jcortez3
+node_modules/
+.next/
+out/
+.vercel/
+.env
+.env.local
+.env*.local
+npm-debug.log*
+.DS_Store
